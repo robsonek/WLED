@@ -24,7 +24,7 @@
   "homepage": "https://github.com/wled/WLED#readme",
   "dependencies": {
     "clean-css": "^5.3.3",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "web-resource-inliner": "^7.0.0",
     "nodemon": "^3.1.9"
   },
